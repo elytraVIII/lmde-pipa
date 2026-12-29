@@ -1,0 +1,11 @@
+# Build outputs and downloaded images
+work/
+out/
+*.img
+*.img.zst
+*.img.xz
+*.img.gz
+SHA256SUMS
+UNSPLIT_SHA256SUMS
+*.log
+.DS_Store

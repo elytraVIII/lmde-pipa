@@ -1,0 +1,5 @@
+# Linux Mint Debian Edition 7 ("Gigi") repo on top of Debian 13 ("Trixie") ARM64
+# Note: Only 'all' (arch-independent Python/theme) and any available arm64 packages
+# install on ARM64; compiled amd64-only packages are skipped gracefully.
+
+deb http://packages.linuxmint.com gigi main upstream import backport

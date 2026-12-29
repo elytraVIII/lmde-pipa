@@ -1,0 +1,16 @@
+# Linux Mint LMDE 7 ("Gigi") packages to attempt (mostly arch:all Python/themes).
+# Any package unavailable for arm64/all is skipped cleanly and logged.
+mint-themes
+mint-y-icons
+mint-l-icons
+mint-x-icons
+mint-backgrounds-wallpapers
+mint-artwork
+mintupdate
+mintinstall
+mintreport
+mintstick
+webapp-manager
+bulky
+sticky
+thingy

@@ -1,0 +1,10 @@
+# Keep Debian 13 (Trixie) ARM64 as the authoritative base for core libraries,
+# while allowing Linux Mint themes, icons, and arch:all apps from 'gigi'.
+
+Package: *
+Pin: release n=gigi
+Pin-Priority: 400
+
+Package: mint-themes mint-y-icons mint-l-icons mint-x-icons mint-backgrounds-wallpapers mint-artwork mintupdate mintinstall mintreport mintstick mintmenu mintdesktop webapp-manager hypnotix bulky sticky thingy
+Pin: release n=gigi
+Pin-Priority: 600
